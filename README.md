@@ -436,11 +436,11 @@ Supports 26+ model fingerprints across Anthropic, OpenAI, Google, DeepSeek, Meta
 | **Collaboration** | atlassian, linear |
 | **Design** | figma |
 | **Data** | [invokely](https://invokely.ai/docs) |
-| **Media** | [uberllm](https://uberllm.dev/docs/mcp) |
+| **Media** | [martllm](https://martllm.com/docs/mcp) |
 
 Invokely's remote MCP configuration uses the no-account trial endpoint, which allows 25 calls per day per IP. It also exposes five workspace tools that require an account; saving or updating workspace items requires Pro. See the [Invokely documentation](https://invokely.ai/docs) for current access details.
 
-UberLLM's remote MCP makes images and videos, prices a request before it runs, and lists AI models with their current prices. It needs an API key in `UBERLLM_API_KEY`, and generation spends prepaid credit (accounts start at $0, there is no free tier). UberLLM is a marketplace: each request is sent to a third-party seller's provider, not run by UberLLM itself. See the [UberLLM MCP guide](https://uberllm.dev/docs/mcp).
+MartLLM's remote MCP makes images and videos, prices a request before it runs, and lists AI models with their current prices. It needs an API key in `MARTLLM_API_KEY`, and generation spends prepaid credit (accounts start at $0, there is no free tier). MartLLM is a marketplace: each request is sent to a third-party seller's provider, not run by MartLLM itself. See the [MartLLM MCP guide](https://martllm.com/docs/mcp).
 
 MCP servers are **filtered by your selected languages** -- Terraform projects see AWS/K8s, Node projects see Vercel/Figma.
 

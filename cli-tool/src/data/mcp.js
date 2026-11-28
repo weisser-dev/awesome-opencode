@@ -3,7 +3,7 @@
 // Source: Official MCP Reference Servers (modelcontextprotocol/servers)
 //         + curated official third-party integrations from mcp.so
 //         + Invokely first-party documentation
-//         + UberLLM first-party documentation
+//         + MartLLM first-party documentation
 
 export const AVAILABLE_MCP = [
   // ── Universal (relevant for all projects) ─────────────────────────────────
@@ -180,11 +180,11 @@ export const AVAILABLE_MCP = [
 
   // ── Media ─────────────────────────────────────────────────────────────────
   {
-    name: 'uberllm',
-    value: 'uberllm',
-    description: 'Image and video generation, plus model price lookup (UberLLM marketplace, API key required)',
+    name: 'martllm',
+    value: 'martllm',
+    description: 'Image and video generation, plus model price lookup (MartLLM marketplace, API key required)',
     category: 'Media',
     relevance: ['node', 'dart'],
-    config: { type: 'remote', url: 'https://api.uberllm.dev/mcp', headers: { Authorization: 'Bearer {env:UBERLLM_API_KEY}' } },
+    config: { type: 'remote', url: 'https://api.martllm.com/mcp', headers: { Authorization: 'Bearer {env:MARTLLM_API_KEY}' } },
   },
 ];
