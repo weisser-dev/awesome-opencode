@@ -433,6 +433,7 @@ Supports 26+ model fingerprints across Anthropic, OpenAI, Google, DeepSeek, Meta
 | **Cloud** | aws, kubernetes |
 | **Deployment** | vercel |
 | **Testing** | puppeteer |
+Soloknuckle is available as a local stdio MCP server: `npx -y -p soloknuckle@1.3.5 soloknuckle-mcp`.
 | **Collaboration** | atlassian, linear |
 | **Design** | figma |
 | **Data** | [invokely](https://invokely.ai/docs) |
