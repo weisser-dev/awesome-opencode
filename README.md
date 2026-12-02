@@ -679,6 +679,7 @@ This project builds on the work of several open-source communities:
 - [OpenCode Discord](https://opencode.ai/discord)
 - [OpenCode Ecosystem](https://opencode.ai/docs/ecosystem/)
 - [multi-llm-plugin](https://github.com/beastlabai/multi-llm-plugin) -- Optional OpenCode plugin for parallel plan, code, and commit reviews across 19 coding CLIs, with validated findings and automated revision.
+- [opencode-venice-central](https://github.com/svetozar-skalper-corporation/opencode-venice-central) -- Global OpenCode config where routing, permissions and gates are generated as code; an agent surfaces a denial instead of working around it.
 - [MCP Server Directory](https://mcp.so)
 - [Official MCP Registry](https://registry.modelcontextprotocol.io)
 - [pricepertoken.com](https://pricepertoken.com) -- LLM pricing and benchmarks
