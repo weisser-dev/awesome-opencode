@@ -46,6 +46,14 @@ export const AVAILABLE_MCP = [
     relevance: ['*'],
     config: { type: 'local', command: ['npx', '-y', '@modelcontextprotocol/server-sequential-thinking'] },
   },
+  {
+    name: 'hemmingway',
+    value: 'hemmingway',
+    description: 'Hemmingway Cloud (qwen4-35b) & natural prose via OAuth MCP',
+    category: 'Universal',
+    relevance: ['*'],
+    config: { type: 'remote', url: 'https://hemmingway.io/api/mcp', oauth: {} },
+  },
 
   // ── Git & Version Control ─────────────────────────────────────────────────
   {

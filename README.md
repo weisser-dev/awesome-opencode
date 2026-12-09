@@ -2,7 +2,7 @@
 
 The most comprehensive collection of agents, skills, and tooling for [OpenCode](https://opencode.ai) -- the open-source AI coding agent.
 
-**108 agents** | **15 skills** | **3 skill packs** | **19 curated MCP servers** | **Live MCP registry search** | **Smart model detection**
+**108 agents** | **15 skills** | **3 skill packs** | **20 curated MCP servers** | **Live MCP registry search** | **Smart model detection**
 
 > Inspired by [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), fully adapted for OpenCode with permissions, skills, and markdown agent format.
 
@@ -422,11 +422,11 @@ Supports 26+ model fingerprints across Anthropic, OpenAI, Google, DeepSeek, Meta
 - **Strong** (Sonnet, GPT-5.1): Code review, architecture, security
 - **Fast** (Haiku, Flash, mini): Exploration, docs, context management
 
-### 19 Curated MCP Servers + Live Registry Search
+### 20 Curated MCP Servers + Live Registry Search
 
 | Category | Servers |
 |----------|---------|
-| **Universal** | context7, gh-grep, memory, fetch, sequential-thinking |
+| **Universal** | context7, gh-grep, memory, fetch, sequential-thinking, [hemmingway](https://hemmingway.io/mcp/) |
 | **Git** | git |
 | **Monitoring** | sentry, axiom |
 | **Database** | postgres, sqlite, redis |
