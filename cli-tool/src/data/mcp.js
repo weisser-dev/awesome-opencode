@@ -128,6 +128,14 @@ export const AVAILABLE_MCP = [
     relevance: ['node'],
     config: { type: 'local', command: ['npx', '-y', 'vercel-mcp'], environment: { VERCEL_TOKEN: '{env:VERCEL_TOKEN}' } },
   },
+  {
+    name: 'buddy',
+    value: 'buddy',
+    description: 'Pipelines, deployments, sandboxes, and build logs (official Buddy.Works)',
+    category: 'Deployment',
+    relevance: ['*'],
+    config: { type: 'remote', url: 'https://mcp.buddy.works/mcp' },
+  },
 
   // ── Browser & Testing ─────────────────────────────────────────────────────
   {
