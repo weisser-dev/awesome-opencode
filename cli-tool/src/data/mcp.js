@@ -3,6 +3,7 @@
 // Source: Official MCP Reference Servers (modelcontextprotocol/servers)
 //         + curated official third-party integrations from mcp.so
 //         + Invokely first-party documentation
+//         + Health Vietnam first-party documentation (https://healthvietnam.com/en/ai-agent)
 
 export const AVAILABLE_MCP = [
   // ── Universal (relevant for all projects) ─────────────────────────────────
@@ -175,5 +176,15 @@ export const AVAILABLE_MCP = [
     category: 'Data',
     relevance: ['*'],
     config: { type: 'remote', url: 'https://invokely.ai/mcp/trial' },
+  },
+
+  // ── Health & Reference ────────────────────────────────────────────────────
+  {
+    name: 'health-vietnam',
+    value: 'health-vietnam',
+    description: 'Zero-auth 15-language medical reference, 16 WHO Asia-Pacific calculators & 5 SKILL.md skills',
+    category: 'Health & Reference',
+    relevance: ['*'],
+    config: { type: 'remote', url: 'https://healthvietnam.com/mcp' },
   },
 ];
