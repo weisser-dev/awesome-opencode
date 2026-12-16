@@ -3,6 +3,7 @@
 // Source: Official MCP Reference Servers (modelcontextprotocol/servers)
 //         + curated official third-party integrations from mcp.so
 //         + Invokely first-party documentation
+//         + Keenable first-party documentation
 
 export const AVAILABLE_MCP = [
   // ── Universal (relevant for all projects) ─────────────────────────────────
@@ -175,5 +176,15 @@ export const AVAILABLE_MCP = [
     category: 'Data',
     relevance: ['*'],
     config: { type: 'remote', url: 'https://invokely.ai/mcp/trial' },
+  },
+
+  // ── Search ────────────────────────────────────────────────────────────────
+  {
+    name: 'keenable',
+    value: 'keenable',
+    description: 'Web search and page fetch as clean markdown (Keenable)',
+    category: 'Search',
+    relevance: ['*'],
+    config: { type: 'remote', url: 'https://api.keenable.ai/mcp', headers: { 'X-API-Key': '{env:KEENABLE_API_KEY}' } },
   },
 ];
