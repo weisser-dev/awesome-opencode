@@ -276,6 +276,19 @@ Wechsel mit dem Keybind `variant_cycle`.
 
 *Preise sind Richtwerte und koennen sich aendern.*
 
+### Monatskosten mit Cache-Treffern abschaetzen
+
+Zaehle die API-Aufrufe aller beteiligten Agenten. Ein Auftrag in OpenCode kann mehrere Aufrufe ausloesen. Berechne die Kosten fuer jedes Modell getrennt und addiere sie anschliessend.
+
+Beispiel mit [GPT-6.2 Sol zum Standardtarif fuer kurzen Kontext](https://developers.openai.com/api/docs/pricing) (18.12.2026). Bei 1.000 Aufrufen pro Tag mit je 2.000 Input- und 500 Output-Tokens fallen in 30 Tagen 60 Mio. Input- und 15 Mio. Output-Tokens an.
+
+| Anteil der Input-Tokens aus dem Cache | Input ohne Cache (2 USD/Mio.) | Cache (0,10 USD/Mio.) | Output (10 USD/Mio.) | Gesamt |
+|---|---:|---:|---:|---:|
+| 0 % | 60 × 2 | 0 | 15 × 10 | 270,00 USD |
+| 80 % | 12 × 2 | 48 × 0,10 | 15 × 10 | 178,80 USD |
+
+Die 48 Mio. Cache-Tokens sind in den 60 Mio. Input-Tokens bereits enthalten. Nutze den gemessenen Anteil aus der Abrechnung deines Anbieters. Im [Kostenrechner von MeetNewAI](https://meetnewai.com/models/api-cost-calculator) kannst du bei gleichem Volumen den Cache-Anteil variieren und die Monatskosten verschiedener Modelle vergleichen.
+
 ---
 
 ## Best Practices
