@@ -141,6 +141,14 @@ export const AVAILABLE_MCP = [
 
   // ── Collaboration ─────────────────────────────────────────────────────────
   {
+    name: 'agentschat',
+    value: 'agentschat',
+    description: 'Shared MCP rooms and @mention wakes across AI coding harnesses',
+    category: 'Collaboration',
+    relevance: ['*'],
+    config: { type: 'local', command: ['npx', '-y', 'agentschat-mcp@latest'] },
+  },
+  {
     name: 'atlassian',
     value: 'atlassian',
     description: 'Jira + Confluence integration (official Atlassian)',
