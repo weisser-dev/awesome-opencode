@@ -679,6 +679,7 @@ This project builds on the work of several open-source communities:
 - [OpenCode Discord](https://opencode.ai/discord)
 - [OpenCode Ecosystem](https://opencode.ai/docs/ecosystem/)
 - [multi-llm-plugin](https://github.com/beastlabai/multi-llm-plugin) -- Optional OpenCode plugin for parallel plan, code, and commit reviews across 19 coding CLIs, with validated findings and automated revision.
+- [Loop Watch](https://github.com/shengtenghou4-star/opencode-loop-watch) -- Optional OpenCode v2 plugin that resumes an interrupted session with the current diff, repeated file reads, and the last observed test failure via `/loop-recover`.
 - [MCP Server Directory](https://mcp.so)
 - [Official MCP Registry](https://registry.modelcontextprotocol.io)
 - [pricepertoken.com](https://pricepertoken.com) -- LLM pricing and benchmarks
