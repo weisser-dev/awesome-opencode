@@ -129,6 +129,16 @@ export const AVAILABLE_MCP = [
     config: { type: 'local', command: ['npx', '-y', 'vercel-mcp'], environment: { VERCEL_TOKEN: '{env:VERCEL_TOKEN}' } },
   },
 
+  // ── CI/CD ─────────────────────────────────────────────────────────────────
+  {
+    name: 'zipline',
+    value: 'zipline',
+    description: 'GitHub Actions runs, job logs and reruns on Zipline runners',
+    category: 'CI/CD',
+    relevance: ['*'],
+    config: { type: 'remote', url: 'https://zipline.fast/mcp' },
+  },
+
   // ── Browser & Testing ─────────────────────────────────────────────────────
   {
     name: 'puppeteer',
