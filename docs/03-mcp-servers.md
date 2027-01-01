@@ -200,6 +200,7 @@ Auth: `opencode mcp auth sentry`
 | Server | Beschreibung | URL/Package |
 |--------|-------------|-------------|
 | **Filesystem** | Dateisystem-Zugriff | `@modelcontextprotocol/server-filesystem` |
+| [GUARDS.md](https://github.com/framerslab/guards.md) | Prueft die Regeln in GUARDS.md und zeigt an, ob ein Dateipfad gesperrt ist | `npx mcp-guards --server` |
 | **GitHub** | GitHub API (Vorsicht: viele Tokens!) | `@modelcontextprotocol/server-github` |
 | **PostgreSQL** | Datenbank-Zugriff | `@modelcontextprotocol/server-postgres` |
 | **Puppeteer** | Browser-Automatisierung | `@modelcontextprotocol/server-puppeteer` |
